@@ -15,13 +15,13 @@ myself without help.
 - Day 10 part 2
 - Day 12
 
-Running score: 20 / 24
+Running score: 21 / 24
 
 ### Day 12: Christmas Tree Farm
 
-TODO. 
+_Published 2026-12-02_.
 
-Score: 0
+Score: 1
 
 ### Day 11: Reactor
 
@@ -36,7 +36,7 @@ source!
 
 Score: 1
 
-### Day 10: Factory, part 1
+### [Day 10: Factory, part 1](https://adventofcode.com/2025/day/10)
 
 I was really proud of solving part 1 without any help or hints, but
 part 2 seems to be requiring some CS stuff I've never heard of, so
