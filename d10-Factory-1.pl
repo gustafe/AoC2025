@@ -108,7 +108,7 @@ sub sec_to_hms {
 
 =pod
 
-=head3 Day 10: Factory, part 1
+=head3 L<Day 10: Factory, part 1|https://adventofcode.com/2025/day/10>
 
 =encoding utf8
 
