@@ -13,7 +13,6 @@ myself without help.
 ## TODO
 
 - Day 10 part 2
-- Day 12
 
 Running score: 21 / 24
 
